@@ -1,4 +1,4 @@
-This is a walk through of a creating a basic Wizard using WizarDroid.NET.  The sample code for this Tutorial is available within the WizarDroid.NET-sample.
+This is a walk-through for a creating a basic Wizard using WizarDroid.NET.  The sample code for this Tutorial is available within the WizarDroid.NET-sample project.
 
 ###Creating a Basic Wizard####
 For this tutorial we will be using Visual Studio 2013. You can replicate this using Xamarin Studio as well.
@@ -9,10 +9,10 @@ For this tutorial we will be using Visual Studio 2013. You can replicate this us
 
    `PM> install-package WizarDroid.NET`
 
-   This will add the latest version of WizarDroid.NET and also pull in the Xamarin.Androind.Support.v4 dependency
+   This will add the latest version of WizarDroid.NET and also pull in the Xamarin.Android.Support.v4 dependency
    
 3. Next we will add two screens which will form the two steps in our wizard.  Later we will put together these Steps in to a flow.
-For the sake of simplicity the two screens will share a common layout file (called tutorial_steps_layout.axml). You may of-course have different layouts for each step.
+For the sake of simplicity the two screens will share a common layout file (called tutorial_steps_layout.axml). 
 
 	<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
               android:orientation="vertical"
@@ -26,7 +26,7 @@ For the sake of simplicity the two screens will share a common layout file (call
             android:textSize="20dp"/>
     </LinearLayout>
 
-4.  To the project add a new class derived from WizardStep, call it "TutorialStep1". Override the OnCreateView to inflate the tutorial_steps_layout and initial the TextView
+4.  To the project add a new class derived from WizardStep, call it "TutorialStep1". Override the OnCreateView to inflate the tutorial_steps_layout and initialize the TextView
 
         public class TutorialStep1 : WizardStep
         {
