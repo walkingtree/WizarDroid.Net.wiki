@@ -74,7 +74,7 @@ For the sake of simplicity the two screens will share a common layout file (call
 
                 void OnWizardComplete()
                 {
-                    throw new System.NotImplementedException();
+                    this.Activity.Finish(); //When wizard completes, just close this activity
                 }
 
                 public override WizardFlow OnSetup()
@@ -106,10 +106,10 @@ For the sake of simplicity the two screens will share a common layout file (call
 
 Note the android:name ties this layout to our TutorialWizardClass that we had defined earlier.
 
-8. Open the MainActivity.cs file and remove the MyButton code:
+8. Open the MainActivity.cs file and remove the MyButton code. Make sure to set the base class to v4 FragmentActivity as well
 
             [Activity(Label = "TutorialWizard", MainLauncher = true, Icon = "@drawable/icon")]
-            public class MainActivity : Activity
+            public class MainActivity : Android.Support.V4.App.FragmentActivity
             {
                 protected override void OnCreate(Bundle bundle)
                 {
