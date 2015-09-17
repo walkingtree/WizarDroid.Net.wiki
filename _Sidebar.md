@@ -1,1 +1,1 @@
-Xamarin Authorized Partner
+![Walking Tree is Xamarin Authorized Partner](https://xamarin.com/content/images/pages/partners/xamarin-authorized-partner.png)
